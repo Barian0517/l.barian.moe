@@ -26,7 +26,7 @@ export interface MusicTrack {
 
 export interface ProfileData {
   displayName: string;
-  quote: string;
+  quotes: string[];
   avatarUrl: string;
   backgroundUrl: string;
   backgroundType: 'image' | 'video'; // Added to support video backgrounds

@@ -6,7 +6,10 @@ export const MUSIC_PLAYLIST_URL = "https://cloudreve.barian.moe/f/jddcb/music.tx
 
 export const PROFILE_DATA: ProfileData = {
   displayName: "༺❀幽༒幽❀༻",
-  quote: "\"與其追風去,不如等風來\"",
+  quotes: [
+    "\"與其追風去,不如等風來\"",
+    "\"愛意隨風起 ,風止意難平\""
+  ],
   avatarUrl: "http://cloudreve.barian.moe/f/44ir/avator.jpg",
   
   // Darker, moody cherry blossom background to match the "Sakura GIF" vibe
@@ -21,7 +24,7 @@ export const PROFILE_DATA: ProfileData = {
   about: {
     name: "幽影桜",
     nicknames: "小幽、幽幽",
-    age: "18 大學",
+    age: "19 大學",
     location: "台北、新北、彰化",
     dislikes: "不禮貌 其他都還好",
     habits: [
@@ -31,12 +34,13 @@ export const PROFILE_DATA: ProfileData = {
       "概率放置",
       "忘記回",
       "已讀忘了",
-      "還有可能一些說話習慣之類的"
+      "還有可能一些說話習慣之類的",
+      "空格代替逗號"
     ]
   },
 
   activity: {
-    socialPriority: "messenger > FB > DC",
+    socialPriority: "messenger / FB / DC / QQ / 微信 / TG / IG / Thread / LINE",
     hours: [
       "週一到週五 早上8.~ 凌晨2.",
       "假日 早上12.~ 凌晨2.、3."
@@ -50,22 +54,24 @@ export const PROFILE_DATA: ProfileData = {
       items: [
         "Apex",
         { name: "原神", description: "主推: 少女、神里綾華" },
-        { name: "遊戲王duel link", description: "主推: 星杯神子夏娃" },
+        { name: "遊戲王duel link", description: "最近在玩烙印" },
         { name: "世界計畫（日）", description: "主推: 宵崎奏" }
       ]
     },
     {
-      title: "-淺坑-",
+      title: "-淡坑-",
       items: [
         { name: "鳴潮", description: "主推: 椿" },
         { name: "崩壞3rd", description: "主推: 希兒" },
         { name: "崩壞:星穹鐵道", description: "主推: 遐蝶" },
+        "絕區零",
+        "光遇",
         "遊戲王master duel"
       ]
     },
     {
-      title: "-雲玩家-",
-      items: ["荒野行動", "Phirgos", "Cytus ii", "光遇"]
+      title: "-音遊-",
+      items: ["Phirgos", "Cytus ii","世界計畫(日)"]
     }
   ],
 

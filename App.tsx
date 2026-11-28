@@ -6,6 +6,7 @@ import FloatingMusicPlayer from './components/FloatingMusicPlayer';
 import SakuraOverlay from './components/SakuraOverlay';
 import IntroAnimation from './components/IntroAnimation';
 import AudioVisualizer from './components/AudioVisualizer';
+import TypewriterQuotes from './components/TypewriterQuotes';
 import { PROFILE_DATA, SECTION_IMAGES } from './constants';
 import { GameItem } from './types';
 
@@ -159,14 +160,15 @@ const App: React.FC = () => {
                     
                     <motion.div 
                         initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.2 }}
-                        className="mt-6 space-y-1"
+                        className="mt-6 space-y-1 w-full flex flex-col items-center"
                     >
                         <h1 className="m-6 text-3xl font-bold text-[#4d8aff] drop-shadow-[0_0_15px_rgba(77,138,255,0.6)] animate-pulse">
                             {PROFILE_DATA.displayName}
                         </h1>
-                        <p className="text-[#a78bfa] font-medium tracking-wider text-xl italic">
-                            {PROFILE_DATA.quote}
-                        </p>
+                        <TypewriterQuotes
+                            quotes={PROFILE_DATA.quotes}
+                            className="text-[#a78bfa] font-medium tracking-wider text-xl italic"
+                        />
                     </motion.div>
 
                     <motion.div 
@@ -298,7 +300,17 @@ const App: React.FC = () => {
                 {/* FOOTER */}
                 <footer className="py-8 text-center text-gray-500 text-xs">
                 <p>© {new Date().getFullYear()} {PROFILE_DATA.about.name}</p>
-                <p className="mt-1 opacity-50">Designed with Glassmorphism</p>
+                <p className="mt-1 opacity-70">
+                  <a
+                    href="https://barian.moe"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-cyan-300 underline decoration-white/30 underline-offset-2 transition-colors"
+                  >
+                    幽影櫻
+                  </a>
+                  製作
+                </p>
                 </footer>
 
             </div>

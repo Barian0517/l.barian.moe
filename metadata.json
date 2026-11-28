@@ -1,5 +1,6 @@
 {
   "name": "barian.moe",
   "description": "Personal profile page for 幽影桜 (Barian)",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": []
 }
